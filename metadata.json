@@ -1,0 +1,7 @@
+{
+  "name": "Voice Planet (音语星球)",
+  "description": "A social audio platform for sharing moods and voice notes with a beautiful, glow-inspired dark UI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
